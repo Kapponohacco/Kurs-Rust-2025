@@ -1,5 +1,6 @@
 fn count_red_beads(n: u32) -> u32 {
-    if n < 2 {0} else {(n - 1) * 2}
+    if n < 2 {0} else {(n - 1) * 2 }
+    //n.saturating_sub(2)
 }
 /*
 fn count_red_beads(n: u32) -> u32 {

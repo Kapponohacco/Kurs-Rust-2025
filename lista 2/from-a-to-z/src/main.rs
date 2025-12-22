@@ -3,8 +3,7 @@ fn gimme_the_letters(sp: &str) -> String {
     let start = chars.next().unwrap();
     let end = chars.last().unwrap();
 
-    (start  ..= end)
-        .collect()
+    (start  ..= end).collect()
 }
 
 fn main() {
